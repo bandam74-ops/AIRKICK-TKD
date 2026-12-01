@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AK TEAM · 상담 | 에어킥 태권도장</title>
+<link rel="icon" href="assets/img/logo-airkick.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="nav solid">
+  <a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK<small>TAEKWONDO</small></span></a>
+  <button class="nav-toggle" aria-label="메뉴 열기"><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html#airkick">에어킥</a></li>
+    <li><a href="index.html#history">연혁</a></li>
+    <li><a href="index.html#teams">단체</a></li>
+    <li><a href="index.html#akteam" class="active">AK TEAM</a></li>
+  </ul>
+</nav>
+<header class="sub-hero blue">
+  <p class="crumb"><a href="index.html">HOME</a> / <a href="index.html#akteam">AK TEAM</a> / 상담</p>
+  <div class="sub-hero-inner">
+    <div>
+      <p class="page-tag">AK TEAM 01 · CONSULTING</p>
+      <h1 class="h-display">CONSULTING</h1>
+      <p class="lead" style="margin-top:14px">입관 상담부터 대학입시, 태권도 진로까지 — 에어킥이 함께 설계합니다.</p>
+    </div>
+  </div>
+</header>
+
+<div class="sub-wrap">
+  <aside class="side-tabs">
+    <button data-tab="admission"><small>ADMISSION</small>입관 상담</button>
+    <button data-tab="college"><small>COLLEGE</small>대학입시 상담</button>
+    <button data-tab="career"><small>CAREER</small>진로 지도 (태권잡스)</button>
+  </aside>
+  <main>
+    <section class="tab-panel" id="admission">
+      <div class="panel-head"><h2><small>ADMISSION PRESENTATION</small>입관 상담 프레젠테이션</h2><p>소개 → 운행 → 수련비 순서로 안내</p></div>
+      <ol class="steps" style="margin-bottom:18px">
+        <li><div><b>도장 소개</b><span>에어킥 소개 · 교육철학 · 시범단/선수단 · 시설 안내</span></div></li>
+        <li><div><b>운행 안내</b><span>차량 운행 노선 · 시간표 · 승하차 위치</span></div></li>
+        <li><div><b>수련비 안내</b><span>수련비 · 도복/용품 · 심사비 · 할인 제도</span></div></li>
+      </ol>
+      <div class="form-card">
+        <header><h3>입관 상담 카드</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid c3">
+            <div class="field"><label>상담일</label><input type="date"></div>
+            <div class="field"><label>수련생 이름</label><input></div>
+            <div class="field"><label>나이 / 학년</label><input></div>
+            <div class="field"><label>보호자 이름</label><input></div>
+            <div class="field"><label>연락처</label><input placeholder="010-0000-0000"></div>
+            <div class="field"><label>유입 경로</label><select><option>지인 소개</option><option>간판 / 현수막</option><option>온라인 검색</option><option>SNS</option><option>기타</option></select></div>
+            <div class="field"><label>희망 수업</label><select><option>태권도</option><option>줄넘기</option><option>시범단</option><option>자유품새단</option></select></div>
+            <div class="field"><label>희망 시간대</label><input placeholder="예) 평일 16:00"></div>
+            <div class="field"><label>차량 운행</label><select><option>필요</option><option>불필요</option></select></div>
+            <div class="field full"><label>상담 메모</label><textarea placeholder="성향, 운동 경험, 보호자 요청 사항 등"></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn" data-save>임시 저장</button><button class="btn primary" data-save>상담 등록</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="college">
+      <div class="panel-head"><h2><small>COLLEGE ADMISSION</small>대학입시 상담</h2><p>태권도 관련 학과 진학 상담</p></div>
+      <div class="form-card">
+        <header><h3>입시 상담지</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid">
+            <div class="field"><label>이름 / 학년</label><input></div>
+            <div class="field"><label>보유 단 · 품</label><input></div>
+            <div class="field"><label>희망 대학 / 학과</label><input placeholder="1지망 · 2지망 · 3지망"></div>
+            <div class="field"><label>전형 유형</label><select><option>수시 — 실기</option><option>수시 — 특기자</option><option>정시</option></select></div>
+            <div class="field full"><label>대회 · 시범 경력</label><textarea placeholder="대회명 / 일자 / 결과"></textarea></div>
+            <div class="field full"><label>실기 준비 계획</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>저장</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="career">
+      <div class="panel-head"><h2><small>TAEKWON JOBS</small>진로 지도 (태권잡스)</h2><p>태권도로 이어지는 다양한 직업</p></div>
+      <div class="role-grid" style="margin-bottom:18px">
+        <div><span>INSTRUCTOR</span><b>지도자 · 사범</b><p>도장 · 학교 · 해외 사범</p></div>
+        <div><span>PERFORMER</span><b>시범 · 공연</b><p>시범단 · 공연단</p></div>
+        <div><span>ATHLETE</span><b>선수</b><p>품새 · 겨루기 · 자유품새</p></div>
+        <div><span>REFEREE</span><b>심판 · 행정</b><p>심판 · 협회 · 국기원</p></div>
+      </div>
+      <div class="form-card">
+        <header><h3>진로 상담 기록</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid">
+            <div class="field"><label>이름</label><input></div>
+            <div class="field"><label>관심 분야</label><input></div>
+            <div class="field full"><label>상담 내용 / 로드맵</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>저장</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer class="footer">
+  <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
+  <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

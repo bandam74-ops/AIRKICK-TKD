@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AK TEAM · 수련생 | 에어킥 태권도장</title>
+<link rel="icon" href="assets/img/logo-airkick.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="nav solid">
+  <a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK<small>TAEKWONDO</small></span></a>
+  <button class="nav-toggle" aria-label="메뉴 열기"><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html#airkick">에어킥</a></li>
+    <li><a href="index.html#history">연혁</a></li>
+    <li><a href="index.html#teams">단체</a></li>
+    <li><a href="index.html#akteam" class="active">AK TEAM</a></li>
+  </ul>
+</nav>
+<header class="sub-hero blue">
+  <p class="crumb"><a href="index.html">HOME</a> / <a href="index.html#akteam">AK TEAM</a> / 수련생</p>
+  <div class="sub-hero-inner">
+    <div>
+      <p class="page-tag">AK TEAM 03 · STUDENT</p>
+      <h1 class="h-display">STUDENT</h1>
+      <p class="lead" style="margin-top:14px">오늘의 수련을 기록하고, 나의 경력을 쌓고, 함께 지키는 약속.</p>
+    </div>
+  </div>
+</header>
+
+<div class="sub-wrap">
+  <aside class="side-tabs">
+    <button data-tab="log"><small>TRAINING LOG</small>훈련일지</button>
+    <button data-tab="career"><small>CAREER</small>경력관리</button>
+    <button data-tab="rules"><small>RULES</small>규칙</button>
+  </aside>
+  <main>
+    <section class="tab-panel" id="log">
+      <div class="panel-head"><h2><small>TRAINING LOG</small>훈련일지</h2><p>매일의 수련을 기록하세요</p></div>
+      <div class="form-card">
+        <header><h3>오늘의 훈련일지</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid c3">
+            <div class="field"><label>날짜</label><input type="date"></div>
+            <div class="field"><label>이름</label><input></div>
+            <div class="field"><label>컨디션</label><select><option>최상</option><option>좋음</option><option>보통</option><option>나쁨</option></select></div>
+            <div class="field full"><label>오늘 배운 기술</label><input placeholder="예) 540 뒤후리기, 고려 품새"></div>
+            <div class="field"><label>잘한 점</label><textarea></textarea></div>
+            <div class="field"><label>보완할 점</label><textarea></textarea></div>
+            <div class="field"><label>내일의 목표</label><textarea></textarea></div>
+            <div class="field full"><label>사범님 코멘트</label><input placeholder="지도자 작성란"></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>일지 저장</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="career">
+      <div class="panel-head"><h2><small>CAREER</small>경력관리</h2><p>음원 · 대회영상</p></div>
+      <div class="fgrid" style="margin-bottom:18px">
+        <label class="upload"><input type="file" accept="audio/*" hidden><b>MUSIC</b>자유품새 · 시범 음원 업로드</label>
+        <label class="upload"><input type="file" accept="video/*" hidden><b>VIDEO</b>대회 · 공연 영상 업로드</label>
+      </div>
+      <div class="form-card">
+        <header><h3>경력 등록</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid c3">
+            <div class="field"><label>구분</label><select><option>대회</option><option>시범 공연</option><option>심사 / 승단</option><option>수상</option></select></div>
+            <div class="field"><label>일자</label><input type="date"></div>
+            <div class="field"><label>대회 · 행사명</label><input></div>
+            <div class="field"><label>결과</label><input placeholder="예) 금상"></div>
+            <div class="field"><label>사용 음원</label><input placeholder="곡명 / 파일"></div>
+            <div class="field"><label>영상 링크</label><input placeholder="https://"></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>경력 추가</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="rules">
+      <div class="panel-head"><h2><small>RULES</small>규칙</h2><p>에어킥 수련생이 함께 지키는 약속</p></div>
+      <div class="form-card">
+        <header><h3>도장 규칙</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <ol class="rule-list">
+            <li><input value="도장에 들어오고 나갈 때 국기와 관장님께 예를 갖춘다."></li>
+            <li><input value="수련 시간 10분 전에 도착해 도복을 갖춘다."></li>
+            <li><input value="사범님과 선·후배를 존중하고 바른 말을 사용한다."></li>
+            <li><input value="안전 수칙을 지키고 장비는 사용 후 제자리에 정리한다."></li>
+            <li><input value="시간을 지배하는 사람 — 약속한 시간을 지킨다. KICK THE TIME."></li>
+            <li><input placeholder="규칙을 추가하세요"></li>
+          </ol>
+          <div class="form-actions"><button class="btn primary" data-save>저장</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer class="footer">
+  <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
+  <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

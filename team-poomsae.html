@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>선수단 · 자유품새단 | 에어킥 태권도장</title>
+<link rel="icon" href="assets/img/logo-airkick.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="nav solid">
+  <a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK<small>TAEKWONDO</small></span></a>
+  <button class="nav-toggle" aria-label="메뉴 열기"><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html#airkick">에어킥</a></li>
+    <li><a href="index.html#history">연혁</a></li>
+    <li><a href="index.html#teams" class="active">단체</a></li>
+    <li><a href="index.html#akteam">AK TEAM</a></li>
+  </ul>
+</nav>
+<header class="sub-hero red">
+  <p class="crumb"><a href="index.html">HOME</a> / <a href="index.html#teams">단체</a> / 선수단</p>
+  <div class="sub-hero-inner">
+    <div>
+      <p class="page-tag">FREESTYLE POOMSAE TEAM · EST. 2022</p>
+      <h1 class="h-display">FREESTYLE<br>POOMSAE</h1>
+      <p class="lead" style="margin-top:14px">에어킥 선수단(자유품새단) — 음악, 품새, 발차기, 아크로바틱을 하나의 작품으로 완성합니다.</p>
+    </div>
+    <div class="mark" style="clip-path:circle(48%)"><img src="assets/img/logo-poomsae-team.png" alt="자유품새팀 마크"></div>
+  </div>
+</header>
+
+<div class="sub-wrap">
+  <aside class="side-tabs">
+    <button data-tab="intro"><small>ABOUT</small>선수단 소개</button>
+    <button data-tab="members"><small>MEMBERS</small>단원</button>
+    <button data-tab="records"><small>RECORDS</small>대회 기록</button>
+    <button data-tab="join"><small>JOIN</small>입단 신청</button>
+  </aside>
+  <main>
+    <section class="tab-panel" id="intro">
+      <div class="panel-head"><h2><small>ABOUT</small>선수단 소개</h2></div>
+      <div class="role-grid">
+        <div><span>MUSIC</span><b>음악</b><p>음원 선정 · 편곡에 맞춘 구성</p></div>
+        <div><span>POOMSAE</span><b>품새</b><p>기본 동작의 정확성과 표현력</p></div>
+        <div><span>KICK</span><b>발차기</b><p>점프 · 회전 · 연속 발차기</p></div>
+        <div><span>ACRO</span><b>아크로바틱</b><p>텀블링 · 공중 기술</p></div>
+      </div>
+      <div class="form-card" style="margin-top:18px">
+        <header><h3>선수단 소개글</h3><span class="tag">작성형식</span></header>
+        <div class="form-body"><div class="field"><textarea placeholder="선수단 창단 배경, 목표, 훈련 방향 등을 작성하세요."></textarea></div>
+          <div class="form-actions"><button class="btn primary" data-save>저장</button></div></div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="members">
+      <div class="panel-head"><h2><small>MEMBERS</small>단원</h2><p>사진 · 이름 · 소속 · 주요 경력</p></div>
+      <div class="member-grid">
+        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>주장 · 고등부</span></div></div>
+        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>중등부</span></div></div>
+        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>초등부</span></div></div>
+        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>초등부</span></div></div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="records">
+      <div class="panel-head"><h2><small>RECORDS</small>대회 기록</h2></div>
+      <div class="form-card">
+        <header><h3>대회 기록 등록</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid c3">
+            <div class="field"><label>대회명</label><input placeholder="예) 전국 자유품새 대회"></div>
+            <div class="field"><label>일자</label><input type="date"></div>
+            <div class="field"><label>부문</label><select><option>개인</option><option>페어</option><option>단체</option></select></div>
+            <div class="field"><label>출전 선수</label><input placeholder="이름"></div>
+            <div class="field"><label>결과</label><select><option>금</option><option>은</option><option>동</option><option>입상</option><option>참가</option></select></div>
+            <div class="field"><label>영상 링크</label><input placeholder="https://"></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>기록 추가</button></div>
+        </div>
+      </div>
+      <div class="tbl-wrap"><table class="sheet">
+        <thead><tr><th>일자</th><th>대회명</th><th>부문</th><th>선수</th><th>결과</th></tr></thead>
+        <tbody><tr><td>—</td><td>등록된 기록이 여기에 표시됩니다</td><td>—</td><td>—</td><td>—</td></tr></tbody>
+      </table></div>
+    </section>
+
+    <section class="tab-panel" id="join">
+      <div class="panel-head"><h2><small>JOIN</small>입단 신청</h2></div>
+      <div class="form-card">
+        <header><h3>선수단 입단 신청서</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid">
+            <div class="field"><label>이름</label><input></div>
+            <div class="field"><label>학년 / 나이</label><input></div>
+            <div class="field"><label>현재 급 · 품 · 단</label><input></div>
+            <div class="field"><label>보호자 연락처</label><input placeholder="010-0000-0000"></div>
+            <div class="field full"><label>지원 동기 / 경력</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>신청</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer class="footer">
+  <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
+  <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
