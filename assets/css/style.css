@@ -520,3 +520,5 @@ dialog.member-modal::backdrop{background:rgba(0,0,0,.75);backdrop-filter:blur(4p
 .hall-bar:hover{background:linear-gradient(90deg,rgba(242,193,78,.32),rgba(7,8,11,.9))}
 .team-split{min-height:calc(100vh - 70px)}
 .sub-h{font-family:var(--display);letter-spacing:.2em;color:var(--blue-glow);font-weight:400;font-size:15px;margin:22px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.ph-statement{font-family:var(--kr-display);font-size:clamp(20px,2vw,28px);line-height:1.5;padding:18px 22px;border-left:3px solid var(--blue);background:var(--panel)}.ph-statement strong{color:var(--blue-glow);font-weight:400}
+.ph-block p.ph-statement{font-size:clamp(20px,2vw,28px);color:#fff;line-height:1.55;margin:0}
