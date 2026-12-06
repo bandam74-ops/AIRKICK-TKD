@@ -718,3 +718,6 @@ table.sheet.fee-tbl{min-width:0}
 .sns-links a.yt:hover{border-color:#ff0033;background:rgba(255,0,51,.1)}
 .sns-links a.yt svg{color:#ff0033}
 .foot-sns svg{flex-shrink:0}
+.yt-btn{background:#ff0033!important;border:0!important;color:#fff!important;display:inline-flex;align-items:center;gap:10px}
+.yt-btn:hover{background:#e0002c!important}
+.yt-btn svg{width:22px;height:22px}
