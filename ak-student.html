@@ -63,6 +63,11 @@
       <div class="form-card"><header><h3>누적 등급제</h3><span class="tag">등급별 패치 · 띠 끈 제공</span></header>
         <div class="form-body"><div class="tiers" data-tiers></div>
           <p class="muted" style="font-size:12.5px;margin-top:10px">루키 (~99) · 브론즈 (~499) · 실버 (~1,000) · 골드 (~2,000) · 플래티넘 (~4,000) · 다이아몬드 (~7,000) · 레전드 (10,000)</p></div></div>
+      <div class="form-card" id="my-stamps"><header><h3>AK 포인트 스탬프</h3><span class="tag">지도진이 찍어주는 활동 스탬프</span></header>
+        <div class="form-body">
+          <div class="pc-top"><div class="field"><label>수련생</label><select data-students></select></div><div class="pc-total st-total"></div></div>
+          <div class="stamp-grid" data-readonly></div>
+          <p class="muted" style="font-size:12.5px;margin-top:10px">활동 1회 완료 → 스탬프 1개 → 목표 달성 시 AK 포인트 자동 지급. 스탬프는 지도진(리더)이 찍어줍니다. 목표 횟수와 지급 포인트는 운영 예시입니다.</p></div></div>
       <div class="form-card"><header><h3>순위 보상</h3><span class="tag">월간 · 분기 · 학기 · 연간 · 상시</span></header>
         <div class="form-body"><ul class="reward-list">
           <li><b>월간 순위<small>청소 우선 선택권</small></b><p>각 청소 파트별 1명씩 선택 (2명씩 고르면 친한 친구끼리 모일 수 있어 1명씩). 그 외 인원은 지도진이 배정합니다.</p></li>
@@ -83,19 +88,51 @@
 
     <section class="tab-panel" id="log">
       <div class="panel-head"><h2><small>TRAINING LOG</small>훈련일지</h2><p>매일의 수련을 기록하세요</p></div>
-      <div class="form-card">
-        <header><h3>오늘의 훈련일지</h3><span class="tag">작성형식</span></header>
+      <div class="form-card log-form">
+        <header><h3>#이름_훈련일지</h3><span class="tag">매일 훈련 후 작성</span></header>
         <div class="form-body">
+          <h4 class="log-h">기본 정보</h4>
           <div class="fgrid c3">
+            <div class="field"><label>이름</label><input placeholder="수련생 이름"></div>
             <div class="field"><label>날짜</label><input type="date"></div>
-            <div class="field"><label>이름</label><input></div>
-            <div class="field"><label>컨디션</label><select><option>최상</option><option>좋음</option><option>보통</option><option>나쁨</option></select></div>
-            <div class="field full"><label>오늘 배운 기술</label><input placeholder="예) 540 뒤후리기, 고려 품새"></div>
-            <div class="field"><label>잘한 점</label><textarea></textarea></div>
-            <div class="field"><label>보완할 점</label><textarea></textarea></div>
-            <div class="field"><label>내일의 목표</label><textarea></textarea></div>
-            <div class="field full"><label>사범님 코멘트</label><input placeholder="지도자 작성란"></div>
+            <div class="field"><label>오늘 훈련시간</label><input placeholder="예) 18:00 ~ 21:00"></div>
           </div>
+          <h4 class="log-h"><i>①</i>오늘의 운동 내용</h4>
+          <div class="field"><textarea placeholder="예) 도약 → 연결기 → 작품 연습"></textarea></div>
+          <h4 class="log-h"><i>②</i>훈련 후 상태 체크 <small>1 전혀 아니다 · 5 매우 그렇다</small></h4>
+          <ol class="cond-list">
+              <li><span class="q">전체 컨디션이 좋았다</span><div class="scale"><label><input type="radio" name="q1" value="1"><span>1</span></label><label><input type="radio" name="q1" value="2"><span>2</span></label><label><input type="radio" name="q1" value="3"><span>3</span></label><label><input type="radio" name="q1" value="4"><span>4</span></label><label><input type="radio" name="q1" value="5"><span>5</span></label></div></li>
+              <li><span class="q">훈련에 충분히 집중했다</span><div class="scale"><label><input type="radio" name="q2" value="1"><span>1</span></label><label><input type="radio" name="q2" value="2"><span>2</span></label><label><input type="radio" name="q2" value="3"><span>3</span></label><label><input type="radio" name="q2" value="4"><span>4</span></label><label><input type="radio" name="q2" value="5"><span>5</span></label></div></li>
+              <li><span class="q">훈련에 최선을 다했다</span><div class="scale"><label><input type="radio" name="q3" value="1"><span>1</span></label><label><input type="radio" name="q3" value="2"><span>2</span></label><label><input type="radio" name="q3" value="3"><span>3</span></label><label><input type="radio" name="q3" value="4"><span>4</span></label><label><input type="radio" name="q3" value="5"><span>5</span></label></div></li>
+              <li><span class="q">훈련 후 피로가 심하지 않다</span><div class="scale"><label><input type="radio" name="q4" value="1"><span>1</span></label><label><input type="radio" name="q4" value="2"><span>2</span></label><label><input type="radio" name="q4" value="3"><span>3</span></label><label><input type="radio" name="q4" value="4"><span>4</span></label><label><input type="radio" name="q4" value="5"><span>5</span></label></div></li>
+              <li><span class="q">근육통 · 뻐근함이 심하지 않다</span><div class="scale"><label><input type="radio" name="q5" value="1"><span>1</span></label><label><input type="radio" name="q5" value="2"><span>2</span></label><label><input type="radio" name="q5" value="3"><span>3</span></label><label><input type="radio" name="q5" value="4"><span>4</span></label><label><input type="radio" name="q5" value="5"><span>5</span></label></div></li>
+              <li><span class="q">통증 없이 훈련할 수 있었다</span><div class="scale"><label><input type="radio" name="q6" value="1"><span>1</span></label><label><input type="radio" name="q6" value="2"><span>2</span></label><label><input type="radio" name="q6" value="3"><span>3</span></label><label><input type="radio" name="q6" value="4"><span>4</span></label><label><input type="radio" name="q6" value="5"><span>5</span></label></div></li>
+              <li><span class="q">계획한 훈련을 충분히 수행했다</span><div class="scale"><label><input type="radio" name="q7" value="1"><span>1</span></label><label><input type="radio" name="q7" value="2"><span>2</span></label><label><input type="radio" name="q7" value="3"><span>3</span></label><label><input type="radio" name="q7" value="4"><span>4</span></label><label><input type="radio" name="q7" value="5"><span>5</span></label></div></li>
+              <li><span class="q">훈련을 통해 발전했다고 느낀다</span><div class="scale"><label><input type="radio" name="q8" value="1"><span>1</span></label><label><input type="radio" name="q8" value="2"><span>2</span></label><label><input type="radio" name="q8" value="3"><span>3</span></label><label><input type="radio" name="q8" value="4"><span>4</span></label><label><input type="radio" name="q8" value="5"><span>5</span></label></div></li>
+          </ol>
+          <h4 class="log-h"><i>③</i>훈련 강도 <small>1 매우 가벼움 · 5 보통 · 10 매우 힘들었음</small></h4>
+          <div class="scale wide"><label><input type="radio" name="rpe" value="1"><span>1</span></label><label><input type="radio" name="rpe" value="2"><span>2</span></label><label><input type="radio" name="rpe" value="3"><span>3</span></label><label><input type="radio" name="rpe" value="4"><span>4</span></label><label><input type="radio" name="rpe" value="5"><span>5</span></label><label><input type="radio" name="rpe" value="6"><span>6</span></label><label><input type="radio" name="rpe" value="7"><span>7</span></label><label><input type="radio" name="rpe" value="8"><span>8</span></label><label><input type="radio" name="rpe" value="9"><span>9</span></label><label><input type="radio" name="rpe" value="10"><span>10</span></label></div>
+          <h4 class="log-h"><i>④</i>통증 및 불편 부위 <small>없으면 "없음"</small></h4>
+          <div class="fgrid c3">
+            <div class="field"><label>부위</label><input placeholder="예) 왼쪽 발목 / 없음"></div>
+            <div class="field"><label>통증 정도 (0~10)</label><select><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+            <div class="field"><label>불편했던 동작</label><input placeholder="예) 착지"></div>
+          </div>
+          <h4 class="log-h"><i>⑤</i>피드백</h4>
+          <div class="fgrid c3">
+            <div class="field"><label>잘된 점 1가지</label><textarea></textarea></div>
+            <div class="field"><label>부족했던 점 1가지</label><textarea></textarea></div>
+            <div class="field"><label>다음 훈련에서 집중할 점</label><textarea></textarea></div>
+          </div>
+          <h4 class="log-h"><i>⑥</i>기술 영상</h4>
+          <div class="fgrid c3">
+            <div class="field"><label>기술명</label><input placeholder="예) 540 뒤후리기"></div>
+            <div class="field"><label>영상 첨부</label><input type="file" accept="video/*"></div>
+            <div class="field"><label>잘한 점 1가지</label><input></div>
+            <div class="field full"><label>반드시 바꿔야 할 점 1가지</label><input></div>
+          </div>
+          <h4 class="log-h"><i>⑦</i>오늘의 한마디</h4>
+          <div class="field"><input placeholder="오늘의 나에게 한마디"></div>
           <div class="form-actions"><button class="btn primary" data-save>일지 저장</button></div>
         </div>
       </div>
@@ -113,6 +150,8 @@
           <div class="fgrid c3">
             <div class="field"><label>구분</label><select><option>대회</option><option>시범 공연</option><option>심사 / 승단</option><option>수상</option></select></div>
             <div class="field"><label>일자</label><input type="date"></div>
+            <div class="field"><label>이름</label><input placeholder="수련생 이름 입력"></div>
+            <div class="field"><label>종목 선택</label><select><option>개인전</option><option>페어</option><option>단체전</option></select></div>
             <div class="field"><label>대회 · 행사명</label><input></div>
             <div class="field"><label>결과</label><input placeholder="예) 금상"></div>
             <div class="field"><label>사용 음원</label><input placeholder="곡명 / 파일"></div>

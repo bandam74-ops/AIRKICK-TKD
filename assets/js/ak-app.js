@@ -293,6 +293,46 @@
         `<td class="pt ${typeof pt === 'number' ? (pt < 0 ? 'neg' : 'pos') : 'txt'}">${typeof pt === 'number' ? (pt > 0 ? '+' : '') + pt : pt}</td></tr>`).join('')).join('') + '</tbody>';
   });
 
+  // ---------- AK 포인트 스탬프 ----------
+  const STAMPS = [
+    { k: 'run', name: '러닝 5km', unit: '1회 = 스탬프 1개', goal: 5, pt: 100 },
+    { k: 'good', name: '도장 내 선행', unit: '지도진 확인 1건 = 스탬프 1개', goal: 5, pt: 50 },
+    { k: 'att', name: '출석', unit: '정규 훈련 1회 = 스탬프 1개', goal: 10, pt: 100 }
+  ];
+  $$('.stamp-grid').forEach(grid => {
+    const card = grid.closest('.form-card'), sel = $('select[data-students]', card), total = $('.st-total', card);
+    const ro = grid.hasAttribute('data-readonly');
+    const render = () => {
+      const s = byId(sel.value);
+      total.innerHTML = s ? `<span>AK 포인트</span><b>${s.points.toLocaleString()}</b>${tierBadge(s.points)}` : '<span>AK 포인트</span><b>—</b>';
+      const st = (s && s.stamps) || {};
+      grid.innerHTML = STAMPS.map(a => {
+        const n = st[a.k] || 0, done = (s && s.stampDone && s.stampDone[a.k]) || 0;
+        let cells = ''; for (let i = 0; i < a.goal; i++) cells += `<button class="stamp${i < n ? ' on' : ''}" data-k="${a.k}" data-i="${i}" ${ro || !s ? 'disabled' : ''} aria-label="${a.name} ${i + 1}번째 칸">${i < n ? 'AK' : i + 1}</button>`;
+        return `<div class="stamp-card"><header><b>${a.name}</b><span>${a.unit}</span></header>
+          <div class="stamp-cells" style="--n:${Math.min(a.goal, 5)}">${cells}</div>
+          <footer><span>${n} / ${a.goal}</span><em>${a.goal}개 달성 → +${a.pt} AK</em>${done ? `<small>달성 ${done}회</small>` : ''}</footer></div>`;
+      }).join('');
+    };
+    grid.addEventListener('click', e => {
+      const b = e.target.closest('.stamp'); if (!b || ro) return;
+      const s = byId(sel.value); if (!s) return toast('먼저 수련생을 선택하세요');
+      const a = STAMPS.find(x => x.k === b.dataset.k), i = +b.dataset.i;
+      s.stamps = s.stamps || {}; s.stampDone = s.stampDone || {};
+      const n = s.stamps[a.k] || 0;
+      if (i === n - 1) { s.stamps[a.k] = n - 1; save(); return toast(`${a.name} 스탬프 1개 취소`); }
+      if (i !== n) return toast('스탬프는 순서대로 찍어 주세요');
+      if (n + 1 >= a.goal) {
+        s.stamps[a.k] = 0; s.stampDone[a.k] = (s.stampDone[a.k] || 0) + 1;
+        addPoints(s, a.pt, `[스탬프] ${a.name} ${a.goal}개 달성`); save();
+        toast(`${s.name} ${a.name} 목표 달성! +${a.pt} AK`);
+      } else { s.stamps[a.k] = n + 1; save(); toast(`${a.name} 스탬프 ${n + 1} / ${a.goal}`); }
+    });
+    sel.addEventListener('change', render);
+    document.addEventListener('ak:update', render);
+    render();
+  });
+
   // reset demo data
   $$('[data-reset-demo]').forEach(b => b.addEventListener('click', () => {
     if (!confirm('시연용 수련생 데이터를 초기화할까요?')) return;

@@ -74,7 +74,8 @@
   document.body.appendChild(toast);
   document.querySelectorAll('[data-save]').forEach(b => b.addEventListener('click', e => {
     e.preventDefault();
-    toast.textContent = '작성 양식 미리보기입니다 — 저장 기능은 준비 중입니다.';
+    const req = b.dataset.require && document.querySelector(b.dataset.require);
+    toast.textContent = req && !req.checked ? '개인정보 수집 · 이용에 동의해 주세요.' : '작성 양식 미리보기입니다 — 저장 기능은 준비 중입니다.';
     toast.classList.add('show');
     clearTimeout(toast._t);
     toast._t = setTimeout(() => toast.classList.remove('show'), 2400);
