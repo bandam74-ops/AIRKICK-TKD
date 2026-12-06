@@ -40,7 +40,14 @@
     const show = id => {
       tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === id));
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === id));
+      // embedded track sites load only when their tab is opened
+      document.querySelectorAll('#' + id + ' iframe[data-src]:not([src])').forEach(f => { f.src = f.dataset.src; });
     };
+    document.querySelectorAll('.frame-nav').forEach(nav => nav.addEventListener('click', e => {
+      const b = e.target.closest('button[data-src]'); if (!b) return;
+      nav.querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
+      document.getElementById(nav.dataset.frame).src = b.dataset.src;
+    }));
     tabBtns.forEach(b => b.addEventListener('click', () => {
       show(b.dataset.tab);
       history.replaceState(null, '', '#' + b.dataset.tab);

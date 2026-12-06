@@ -6,7 +6,8 @@
 - `index.html` — 1P 에어킥 / 2P 연혁 / 3P 단체 (+명예의 전당) / 4P 수련생 / 5P AK TEAM
 - `team-poomsae.html`, `team-demo.html` — 선수단(자유품새단), 시범단
 - `ak-student.html` — 출석 체크 · AK 포인트 · 명예의 전당 · 훈련일지 · 경력관리 · 규칙
-- `ak-consult.html`, `ak-operator.html` — 상담 / 운영자 (메뉴얼 · 수련생 체크 · 업무체크)
+- `ak-consult.html` — 상담: 입관 상담 + 2트랙 (TRACK 1 대학입시 분석 = taekwondo-admission, TRACK 2 태권잡스 = taekwonjobs 사이트 임베드)
+- `ak-operator.html` — 운영자 (메뉴얼 · 수련생 체크 · 업무체크)
 - `assets/js/ak-data.js` — 상점/벌점 규칙, 등급제, 운행 루트, 청소 배분 데이터
 - `assets/js/ak-app.js` — 출석 · 포인트 계산기 · 청소 · 운행 · 단원 프로필 동작
 
