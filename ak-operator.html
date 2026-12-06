@@ -18,6 +18,7 @@
     <li><a href="index.html#airkick">에어킥</a></li>
     <li><a href="index.html#history">연혁</a></li>
     <li><a href="index.html#teams">단체</a></li>
+    <li><a href="index.html#student">수련생</a></li>
     <li><a href="index.html#akteam" class="active">AK TEAM</a></li>
   </ul>
 </nav>
@@ -56,35 +57,43 @@
         </div>
       </div>
 
-      <div class="form-card">
-        <header><h3>운행</h3><span class="tag">구글 지도 활용</span></header>
+      <div class="form-card" id="route-elementary">
+        <header><h3>차량 운행 — 초등부 루트</h3><span class="tag">정해진 장소만 운행 · 담당 허찬회</span></header>
         <div class="form-body">
-          <div class="fgrid c3">
-            <div class="field"><label>노선명</label><input placeholder="예) 1호차 불당 A코스"></div>
-            <div class="field"><label>담당자</label><input></div>
-            <div class="field"><label>구글 지도 링크</label><input placeholder="https://maps.app.goo.gl/..."></div>
+          <div class="route-meta">
+            <div class="field"><label>수업 시작 시간</label><input type="time" value="16:00"></div>
+            <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/FQD6sZNbEUX5wiBR9">🗺 구글맵 루트 모음 열기</a>
           </div>
-          <div class="tbl-wrap" style="margin-top:14px"><table class="sheet">
-            <thead><tr><th style="width:70px">순서</th><th>정류 위치</th><th style="width:120px">시간</th><th>탑승 수련생</th></tr></thead>
+          <div class="tbl-wrap"><table class="sheet">
+            <thead><tr><th style="width:60px">순서</th><th>정류 위치</th><th style="width:140px">기준</th><th style="width:110px">도착 시간</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+          <p class="muted" style="font-size:12.5px;margin-top:8px">수업 시작 시간을 바꾸면 각 정류장 도착 시간이 자동 계산됩니다.</p>
+        </div>
+      </div>
+      <div class="form-card">
+        <header><h3>차량 운행 — 주니어 루트</h3><span class="tag">입관자 거주지에 따라 상이</span></header>
+        <div class="form-body">
+          <div class="route-meta"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/dRFq7jAPhQ7ZhzXK6">🗺 구글맵 루트 모음 열기</a></div>
+          <div class="tbl-wrap"><table class="sheet">
+            <thead><tr><th style="width:60px">순서</th><th>정류 위치 (입관자 거주지)</th><th style="width:120px">시간</th><th>탑승 수련생</th></tr></thead>
             <tbody>
-              <tr><td class="c">1</td><td><input placeholder="위치"></td><td><input placeholder="15:30"></td><td><input></td></tr>
-              <tr><td class="c">2</td><td><input placeholder="위치"></td><td><input placeholder="15:40"></td><td><input></td></tr>
-              <tr><td class="c">3</td><td><input placeholder="위치"></td><td><input placeholder="15:50"></td><td><input></td></tr>
+              <tr><td class="c">1</td><td><input placeholder="위치"></td><td><input placeholder="18:30"></td><td><input></td></tr>
+              <tr><td class="c">2</td><td><input placeholder="위치"></td><td><input placeholder="18:40"></td><td><input></td></tr>
+              <tr><td class="c">3</td><td><input placeholder="위치"></td><td><input placeholder="18:50"></td><td><input></td></tr>
             </tbody>
           </table></div>
         </div>
       </div>
 
-      <div class="form-card">
-        <header><h3>청소</h3><span class="tag">구역 · 역할 · 담당자 분배</span></header>
+      <div class="form-card" id="cleaning">
+        <header><h3>청소 매뉴얼</h3><span class="tag">파트 · 인원 · 담당자 분배 · 담당 허찬회</span></header>
         <div class="form-body">
-          <ul class="check-list">
-            <li><label><input type="checkbox"> 수련장 매트 · 바닥 <span class="who">담당: ____</span></label></li>
-            <li><label><input type="checkbox"> 탈의실 · 신발장 <span class="who">담당: ____</span></label></li>
-            <li><label><input type="checkbox"> 화장실 · 세면대 <span class="who">담당: ____</span></label></li>
-            <li><label><input type="checkbox"> 용품 정리 (미트 · 매트 · 줄넘기) <span class="who">담당: ____</span></label></li>
-            <li><label><input type="checkbox"> 사무실 · 상담실 <span class="who">담당: ____</span></label></li>
-          </ul>
+          <div class="floor-map"><img src="assets/img/cleaning-map.png" alt="도장 배치도 — 소도구, 전자칠판·소매트, 대매트, 정수기, 웨이트, 거울, 사물함·의자"></div>
+          <div class="cl-head"><b class="cl-total"></b>
+            <span style="display:flex;gap:6px"><button class="mini cl-add">+ 파트 추가</button><button class="mini cl-reset">기본값 복원</button></span></div>
+          <div class="cl-list"></div>
+          <p class="muted" style="font-size:12.5px;margin-top:10px">인원이 수시로 바뀌므로 파트별 담당자 칸을 자유롭게 추가/삭제할 수 있고, 내용과 위치 사진을 넣어 아이들이 쉽게 알아볼 수 있도록 했습니다.</p>
         </div>
       </div>
 
@@ -104,41 +113,95 @@
 
     <!-- 수련생 체크 -->
     <section class="tab-panel" id="students">
-      <div class="panel-head"><h2><small>STUDENT CHECK</small>수련생 체크</h2><p>출석체크 · 개인 데이터</p></div>
-      <div class="form-card">
-        <header><h3>출석체크</h3><span class="tag">2026. 12</span></header>
-        <div class="form-body tbl-wrap">
-          <table class="sheet">
-            <thead><tr><th>이름</th><th>반</th><th class="c">월</th><th class="c">화</th><th class="c">수</th><th class="c">목</th><th class="c">금</th><th class="c">출석률</th></tr></thead>
-            <tbody>
-              <tr><td><input placeholder="수련생"></td><td><input placeholder="초등A"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c">—</td></tr>
-              <tr><td><input placeholder="수련생"></td><td><input placeholder="초등B"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c">—</td></tr>
-              <tr><td><input placeholder="수련생"></td><td><input placeholder="중등"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c"><input type="checkbox"></td><td class="c">—</td></tr>
-            </tbody>
-          </table>
+      <div class="panel-head"><h2><small>STUDENT CHECK</small>수련생 체크</h2><p>출석부 · 개인 데이터 · 상벌 포인트 계산기</p></div>
+      <p class="demo-note"><b>시연 버전</b> — 입력한 내용은 이 브라우저에만 저장됩니다. 실제 운영 시 로그인 · 서버 저장이 연결됩니다. <button class="mini" data-reset-demo>시연 데이터 초기화</button></p>
+
+      <div class="form-card" id="roll">
+        <header><h3>출석부 (지도자 버전)</h3><span class="tag">출석 +5 · 18시 이후 −5 · 지도자 확인 후 취소 가능</span></header>
+        <div class="form-body">
+          <div class="score" id="roll-summary" style="margin-bottom:14px"></div>
+          <div class="roll-grid">
+            <ul class="roll-list" id="roll-list"></ul>
+            <div class="roll-detail" id="roll-detail"></div>
+          </div>
         </div>
       </div>
 
-      <div class="form-card">
-        <header><h3>개인 데이터</h3><span class="tag">상담 이력 · 시합/시범 참여 · 상벌 포인트</span></header>
+      <form class="form-card" id="new-student">
+        <header><h3>신규 수련생 등록</h3><span class="tag">수업 요일이 출석표에 자동 표시</span></header>
         <div class="form-body">
-          <div class="fgrid c3" style="margin-bottom:16px">
-            <div class="field"><label>수련생</label><input></div>
-            <div class="field"><label>급 · 품 · 단</label><input></div>
-            <div class="field"><label>입관일</label><input type="date"></div>
+          <div class="fgrid c3">
+            <div class="field"><label>이름</label><input name="name"></div>
+            <div class="field"><label>생년월일</label><input name="birth" type="date"></div>
+            <div class="field"><label>학교</label><input name="school"></div>
+            <div class="field"><label>반</label><select name="cls"><option>유아</option><option>초등A</option><option>초등B</option><option>중고등</option><option>입시반</option><option>시범단</option><option>선수단</option><option>성인</option></select></div>
+            <div class="field full"><label>수업 요일 (주 1~5회)</label>
+              <div class="days">
+                <label><input type="checkbox" name="day" value="1"><span>월</span></label><label><input type="checkbox" name="day" value="2"><span>화</span></label>
+                <label><input type="checkbox" name="day" value="3"><span>수</span></label><label><input type="checkbox" name="day" value="4"><span>목</span></label>
+                <label><input type="checkbox" name="day" value="5"><span>금</span></label><label><input type="checkbox" name="day" value="6"><span>토</span></label>
+              </div></div>
           </div>
-          <div class="score" style="margin-bottom:16px">
-            <div class="pt plus"><span>상점</span><b>+0</b></div>
-            <div class="pt minus"><span>벌점</span><b>-0</b></div>
-            <div class="pt"><span>시합 참여</span><b>0</b></div>
-            <div class="pt"><span>시범 참여</span><b>0</b></div>
+          <div class="form-actions"><button class="btn primary" type="submit">등록</button></div>
+        </div>
+      </form>
+
+      <form class="form-card" id="profile-form" onsubmit="return false">
+        <header><h3>개인 데이터</h3><span class="tag">입관원서 · 추가 내용 · 담당 허찬회</span></header>
+        <div class="form-body">
+          <div class="fgrid c3" style="margin-bottom:6px">
+            <div class="field"><label>수련생 불러오기</label><select data-students></select></div>
+            <div class="field"><label>AK 포인트</label><div class="pf-points" style="padding:10px 0;font-family:var(--display);font-size:22px">—</div></div>
           </div>
-          <div class="fgrid">
-            <div class="field"><label>상담 이력</label><textarea placeholder="일자 / 상담자 / 내용"></textarea></div>
-            <div class="field"><label>시합 참여 · 시범 참여 기록</label><textarea placeholder="일자 / 대회·행사명 / 결과"></textarea></div>
-            <div class="field full"><label>상 · 벌 포인트 사유</label><input placeholder="예) +2 수련 태도 우수"></div>
+          <h4 class="sub-h">입관원서 내용</h4>
+          <div class="fgrid c3">
+            <div class="field"><label>이름</label><input name="pname"></div>
+            <div class="field"><label>생년월일</label><input name="pbirth" type="date"></div>
+            <div class="field"><label>학교</label><input name="pschool"></div>
+            <div class="field"><label>형제자매</label><input></div>
+            <div class="field"><label>특기</label><input></div>
+            <div class="field"><label>취미</label><input></div>
+            <div class="field"><label>진로희망</label><input></div>
+            <div class="field full"><label>주소</label><input></div>
+            <div class="field"><label>보호자 성함</label><input></div>
+            <div class="field"><label>보호자 연락처</label><input placeholder="010-0000-0000"></div>
+            <div class="field"><label>보호자 생년월일 · 직업</label><input></div>
+            <div class="field"><label>본인 장점</label><textarea style="min-height:70px"></textarea></div>
+            <div class="field"><label>본인 단점</label><textarea style="min-height:70px"></textarea></div>
+            <div class="field"><label>목표 기술</label><textarea style="min-height:70px"></textarea></div>
+          </div>
+          <h4 class="sub-h">추가 내용</h4>
+          <div class="fgrid c3">
+            <div class="field"><label>단증번호</label><input></div>
+            <div class="field"><label>현 품 (단)</label><input></div>
+            <div class="field"><label>상벌점 현황</label><input placeholder="아래 계산기와 연동"></div>
+            <div class="field full"><label>활동 실적 (입상 · 시범 · 대표 활동 · 촬영 등)</label><textarea style="min-height:80px"></textarea></div>
+            <div class="field"><label>상담 이력</label><textarea style="min-height:80px"></textarea></div>
+            <div class="field"><label>학생부 <small style="color:#ffcf6b">(입시 상담 시 활용 · 동의서 필요)</small></label><textarea style="min-height:80px"></textarea></div>
+            <div class="field"><label>개인정보 활용 동의</label><select><option>미제출</option><option>동의서 제출 완료</option></select></div>
           </div>
           <div class="form-actions"><button class="btn primary" data-save>저장</button></div>
+        </div>
+      </form>
+
+      <div class="form-card" id="point-calc">
+        <header><h3>상벌 포인트 계산기</h3><label class="switch"><input type="checkbox" id="leader-lock" checked> 지도자 모드 (입력 가능)</label></header>
+        <div class="form-body">
+          <div class="pc-top">
+            <div class="field"><label>수련생</label><select data-students></select></div>
+            <div class="pc-total"></div>
+          </div>
+          <div class="pc-grid">
+            <div>
+              <div class="seg pc-mode"><button class="active" data-mode="merits">+ 상점</button><button data-mode="penalties">− 벌점</button></div>
+              <div class="pc-pick"></div>
+              <form class="pc-custom"><input name="pt" type="number" placeholder="±점수"><input name="reason" placeholder="사유 직접 입력"><button class="mini" type="submit">입력</button></form>
+            </div>
+            <div>
+              <h4 class="sub-h" style="margin-top:0">최근 내역</h4>
+              <ul class="pc-log"></ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -228,6 +291,8 @@
   <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
   <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
 </footer>
+<script src="assets/js/ak-data.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/ak-app.js"></script>
 </body>
 </html>

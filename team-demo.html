@@ -18,6 +18,7 @@
     <li><a href="index.html#airkick">에어킥</a></li>
     <li><a href="index.html#history">연혁</a></li>
     <li><a href="index.html#teams" class="active">단체</a></li>
+    <li><a href="index.html#student">수련생</a></li>
     <li><a href="index.html#akteam">AK TEAM</a></li>
   </ul>
 </nav>
@@ -28,6 +29,7 @@
       <p class="page-tag">TAEKWONDO DEMONSTRATION TEAM</p>
       <h1 class="h-display">DEMONSTRATION<br>TEAM</h1>
       <p class="lead" style="margin-top:14px">세계 무대에서 검증된 에어킥 지도법 — 격파, 발차기, 공중기술, 호신술로 태권도의 모범을 보여줍니다.</p>
+      <div class="hero-actions"><a href="https://www.instagram.com/airkick_demo/" target="_blank" rel="noopener" class="btn insta-btn">📷 공식 인스타그램 @airkick_demo</a></div>
     </div>
     <div class="mark" style="background:#fff;display:grid;place-items:center"><img src="assets/img/logo-demo-team.png" alt="시범단 마크" style="width:96%;height:auto;object-fit:contain;transform:translateX(4%)"></div>
   </div>
@@ -37,8 +39,13 @@
   <aside class="side-tabs">
     <button data-tab="intro"><small>ABOUT</small>시범단 소개</button>
     <button data-tab="members"><small>MEMBERS</small>단원</button>
-    <button data-tab="shows"><small>PERFORMANCE</small>시범 공연 기록</button>
+    <button data-tab="history"><small>HISTORY</small>연혁</button>
+    <button data-tab="program"><small>EDUCATION</small>교육 프로그램</button>
+    <button data-tab="schedule"><small>SCHEDULE</small>공연 · 교육 일정</button>
+    <button data-tab="audition"><small>AUDITION</small>단원 선발 오디션</button>
+    <button data-tab="membership"><small>MEMBERSHIP</small>안무 · 시범단 만들기</button>
     <button data-tab="request"><small>REQUEST</small>공연 의뢰</button>
+    <button data-tab="partner"><small>PARTNERSHIP</small>파트너십 · 제휴</button>
   </aside>
   <main>
     <section class="tab-panel" id="intro">
@@ -57,31 +64,118 @@
     </section>
 
     <section class="tab-panel" id="members">
-      <div class="panel-head"><h2><small>MEMBERS</small>단원</h2><p>사진 · 이름 · 포지션</p></div>
+      <div class="panel-head"><h2><small>MEMBERS</small>단원</h2><p>카드를 클릭하면 경력 · 수상 · 활동 기록이 열립니다</p></div>
       <div class="member-grid">
-        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>단장 · 격파</span></div></div>
-        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>공중발차기</span></div></div>
-        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>품새</span></div></div>
-        <div class="member"><div class="ph">PHOTO</div><div class="meta"><b>이름</b><span>호신술</span></div></div>
+        <div class="member" data-member='{"name":"이찬민","slogan":"슬로건을 입력하세요","sns":"@Chanmin_leee","badges":["국가대표"],"경력":["세계태권도연맹 시범단 코치"],"수상":["세계비치태권도 1위","US Open 자유품새 개인 2위"],"활동":["아메리카 갓 탤런트 골든부저"]}'>
+          <div class="badges"><span class="badge-mark nat">국가대표</span></div>
+          <div class="ph">PHOTO</div><div class="meta"><b>이찬민</b><span>시범단</span><small>@Chanmin_leee</small></div></div>
+        <div class="member" data-member='{"name":"단원 이름","slogan":"나의 슬로건","sns":"","badges":["아이돌"],"경력":["경력 사항"],"수상":["수상 내역"],"활동":["활동 내역"]}'>
+          <div class="badges"><span class="badge-mark idol">아이돌</span></div>
+          <div class="ph">PHOTO</div><div class="meta"><b>단원 이름</b><span>공중발차기</span></div></div>
+        <div class="member" data-member='{"name":"단원 이름","slogan":"나의 슬로건","sns":"","badges":[],"경력":["경력 사항"],"수상":["수상 내역"],"활동":["활동 내역"]}'>
+          <div class="ph">PHOTO</div><div class="meta"><b>단원 이름</b><span>품새</span></div></div>
+        <div class="member" data-member='{"name":"단원 이름","slogan":"나의 슬로건","sns":"","badges":[],"경력":["경력 사항"],"수상":["수상 내역"],"활동":["활동 내역"]}'>
+          <div class="ph">PHOTO</div><div class="meta"><b>단원 이름</b><span>격파</span></div></div>
+      </div>
+      <div class="form-card" style="margin-top:18px">
+        <header><h3>단원 프로필 등록</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid c3">
+            <div class="field"><label>이름</label><input></div>
+            <div class="field"><label>슬로건</label><input placeholder="나를 표현하는 한 문장"></div>
+            <div class="field"><label>SNS</label><input placeholder="@instagram"></div>
+            <div class="field"><label>표시 마크</label><select><option>없음</option><option>국가대표</option><option>아이돌</option><option>직접 입력</option></select></div>
+            <div class="field"><label>포지션</label><input placeholder="격파 · 공중발차기 · 품새"></div>
+            <div class="field"><label>하이라이트 영상</label><input placeholder="https://"></div>
+            <div class="field"><label>경력 (사진 첨부)</label><textarea></textarea></div>
+            <div class="field"><label>수상 (사진 첨부)</label><textarea></textarea></div>
+            <div class="field"><label>활동 (사진 · URL)</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>단원 등록</button></div>
+        </div>
       </div>
     </section>
 
-    <section class="tab-panel" id="shows">
-      <div class="panel-head"><h2><small>PERFORMANCE</small>시범 공연 기록</h2></div>
+    <section class="tab-panel" id="history">
+      <div class="panel-head"><h2><small>HISTORY</small>시범단 연혁</h2></div>
+      <div class="timeline" style="max-height:none">
+        <div class="tl-year hl"><span class="y">2019</span><ul><li><b>1·4·6월</b>제1~3회 에어킥 트레이닝 파티</li><li><b>9월</b>태권도페스티벌 대회 총괄</li></ul></div>
+        <div class="tl-year"><span class="y">2018</span><ul><li>건군 70주년 국군의 날 태권도시범 자문 · 기술 지도</li><li>2018 자카르타 아시안게임 개회식 시범지도 코치</li></ul></div>
+        <div class="tl-year"><span class="y">2013</span><ul><li>한국·베트남 수교 20주년 문광부 행사 지도 안무</li></ul></div>
+        <div class="tl-year"><span class="y">20XX</span><ul><li><em>시범단 연혁을 추가하세요</em></li></ul></div>
+      </div>
+      <p class="muted" style="font-size:13px">전체 연혁은 <a href="index.html#history" style="color:var(--blue-glow)">2P 연혁</a>에서 볼 수 있습니다.</p>
+    </section>
+
+    <section class="tab-panel" id="program">
+      <div class="panel-head"><h2><small>EDUCATION</small>교육 프로그램</h2><p>AK 시리즈 · 수료증 발급</p></div>
+      <div class="prog-grid" style="margin-bottom:18px">
+        <div class="prog"><div class="en">AK <span>BREAKING</span></div><p>위력 · 기술 격파 단계별 과정</p><div class="lv"><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+        <div class="prog"><div class="en">AK <span>TRICKING</span></div><p>회전 · 플립 · 트위스트 공중 기술</p><div class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+        <div class="prog"><div class="en">AK <span>SERIES +</span></div><p>시리즈 추가 예정</p><div class="lv"><i></i><i></i><i></i><i></i></div></div>
+      </div>
       <div class="form-card">
-        <header><h3>공연 기록 등록</h3><span class="tag">작성형식</span></header>
+        <header><h3>교육 프로그램 신청</h3><span class="tag">수료 시 교육 수료증 발급</span></header>
         <div class="form-body">
           <div class="fgrid c3">
-            <div class="field"><label>행사명</label><input placeholder="예) 지역 축제 개막 공연"></div>
-            <div class="field"><label>일자</label><input type="date"></div>
-            <div class="field"><label>장소</label><input></div>
-            <div class="field"><label>참여 인원</label><input type="number" placeholder="명"></div>
-            <div class="field"><label>프로그램</label><input placeholder="격파 · 품새 · 공중기술"></div>
-            <div class="field"><label>사진 / 영상 링크</label><input placeholder="https://"></div>
+            <div class="field"><label>신청 과정</label><select><option>AK Breaking</option><option>AK Tricking</option></select></div>
+            <div class="field"><label>이름 / 소속</label><input></div>
+            <div class="field"><label>연락처</label><input placeholder="010-0000-0000"></div>
+            <div class="field"><label>구분</label><select><option>수련생</option><option>지도자</option><option>단체</option></select></div>
+            <div class="field"><label>희망 일정</label><input type="date"></div>
+            <div class="field"><label>수료증 발급</label><select><option>발급 희망</option><option>미희망</option></select></div>
           </div>
-          <div class="form-actions"><button class="btn primary" data-save>기록 추가</button></div>
+          <div class="form-actions"><button class="btn primary" data-save>신청하기</button></div>
         </div>
       </div>
+    </section>
+
+    <section class="tab-panel" id="schedule">
+      <div class="panel-head"><h2><small>SCHEDULE</small>공연 · 교육 일정</h2><p><span class="pos">■</span> 교육 &nbsp; <span class="neg">■</span> 공연</p></div>
+      <div class="form-card"><header><h3>2026. 12</h3><span class="tag">예시 일정</span></header>
+        <div class="form-body tbl-wrap"><div class="cal" style="min-width:560px" data-year="2026" data-month="12"
+          data-events='{"6":["AK Breaking 1기"],"12":["!지역 축제 공연"],"13":["AK Tricking 1기"],"20":["!송년 시범 공연"],"27":["오디션"]}'></div></div></div>
+    </section>
+
+    <section class="tab-panel" id="audition">
+      <div class="panel-head"><h2><small>AUDITION</small>단원 선발 오디션</h2></div>
+      <div class="notice">
+        <span class="dd">D-21</span>
+        <div><h3>2027 에어킥 시범단 신규 단원 선발 오디션 (예시)</h3><p>접수 ~ 12. 20 · 오디션 12. 27 · 장소: 에어킥 태권도장 · 종목: 발차기 / 격파 / 품새 / 자유 퍼포먼스</p></div>
+        <a href="#apply" class="btn primary" onclick="document.getElementById('aud-form').scrollIntoView({behavior:'smooth'});return false">지원하기</a>
+      </div>
+      <div class="form-card" id="aud-form">
+        <header><h3>오디션 지원서</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid">
+            <div class="field"><label>이름</label><input></div>
+            <div class="field"><label>생년월일</label><input type="date"></div>
+            <div class="field"><label>현재 품 · 단</label><input></div>
+            <div class="field"><label>연락처 (보호자)</label><input></div>
+            <div class="field"><label>지원 종목</label><select><option>발차기</option><option>격파</option><option>품새</option><option>아크로바틱 / 트릭킹</option></select></div>
+            <div class="field"><label>자기소개 영상 링크</label><input placeholder="https://"></div>
+            <div class="field full"><label>경력 · 지원 동기</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>지원서 제출</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="membership">
+      <div class="panel-head"><h2><small>MEMBERSHIP</small>안무 판매 · 시범단 만들기</h2><p>멤버십 혹은 일회성 구매</p></div>
+      <div class="plan-grid">
+        <div class="plan">
+          <h4>안무 판매</h4><div class="price">일회성 구매 · 멤버십</div>
+          <ul><li>시범단 안무 영상 + 튜토리얼</li><li>카운트 · 대형 · 동선 자료</li><li>음원 구성 가이드</li></ul>
+          <p class="warn">※ 해당 (전/후)반기에 시범단이 사용 중인 안무는 게시하지 않습니다.</p>
+        </div>
+        <div class="plan hot">
+          <h4>시범단 만들기</h4><div class="price">지도자 멤버십 혜택</div>
+          <ul><li>기술별 지도법</li><li>훈련법</li><li>구성법</li><li>체계 구축</li><li>디자인 (로고 · 단복 · 포스터)</li></ul>
+          <p class="warn" style="color:var(--muted)">시범단을 처음 만드는 초보 지도자를 위한 정보 공유 &amp; 교육 콘텐츠</p>
+        </div>
+      </div>
+      <div class="form-actions"><button class="btn primary" data-save>멤버십 문의</button></div>
     </section>
 
     <section class="tab-panel" id="request">
@@ -100,12 +194,33 @@
         </div>
       </div>
     </section>
+
+    <section class="tab-panel" id="partner">
+      <div class="panel-head"><h2><small>PARTNERSHIP</small>파트너십 · 제휴 신청</h2><p>스폰서십 및 협력 제안</p></div>
+      <div class="form-card">
+        <header><h3>제휴 신청서</h3><span class="tag">작성형식</span></header>
+        <div class="form-body">
+          <div class="fgrid">
+            <div class="field"><label>기업 / 단체명</label><input></div>
+            <div class="field"><label>담당자 · 연락처</label><input></div>
+            <div class="field"><label>제휴 유형</label><select><option>스폰서십 (물품)</option><option>스폰서십 (후원금)</option><option>콘텐츠 협업</option><option>행사 협력</option><option>기타</option></select></div>
+            <div class="field"><label>웹사이트 / SNS</label><input placeholder="https://"></div>
+            <div class="field full"><label>제안 내용</label><textarea></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>제휴 신청</button></div>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
+
+<dialog class="member-modal" id="member-modal"><button class="mm-close" aria-label="닫기">✕</button><div class="mm-body"></div></dialog>
 <footer class="footer">
   <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
   <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
 </footer>
+<script src="assets/js/ak-data.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/ak-app.js"></script>
 </body>
 </html>

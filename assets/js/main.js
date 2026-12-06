@@ -47,8 +47,9 @@
       const top = document.querySelector('.sub-wrap').getBoundingClientRect().top + window.scrollY - 80;
       if (window.scrollY > top) window.scrollTo({ top, behavior: 'smooth' });
     }));
-    const h = location.hash.slice(1);
-    show(h && document.getElementById(h) ? h : tabBtns[0].dataset.tab);
+    const fromHash = () => { const h = location.hash.slice(1); show(h && document.getElementById(h) ? h : tabBtns[0].dataset.tab); };
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
   }
 
   // segmented controls

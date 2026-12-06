@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AK TEAM · 수련생 | 에어킥 태권도장</title>
+<title>수련생 | 에어킥 태권도장</title>
 <link rel="icon" href="assets/img/logo-airkick.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,27 +18,69 @@
     <li><a href="index.html#airkick">에어킥</a></li>
     <li><a href="index.html#history">연혁</a></li>
     <li><a href="index.html#teams">단체</a></li>
-    <li><a href="index.html#akteam" class="active">AK TEAM</a></li>
+    <li><a href="index.html#student" class="active">수련생</a></li>
+    <li><a href="index.html#akteam">AK TEAM</a></li>
   </ul>
 </nav>
 <header class="sub-hero blue">
-  <p class="crumb"><a href="index.html">HOME</a> / <a href="index.html#akteam">AK TEAM</a> / 수련생</p>
+  <p class="crumb"><a href="index.html">HOME</a> / <a href="index.html#student">수련생</a></p>
   <div class="sub-hero-inner">
     <div>
-      <p class="page-tag">AK TEAM 03 · STUDENT</p>
+      <p class="page-tag">4P · STUDENT</p>
       <h1 class="h-display">STUDENT</h1>
-      <p class="lead" style="margin-top:14px">오늘의 수련을 기록하고, 나의 경력을 쌓고, 함께 지키는 약속.</p>
+      <p class="lead" style="margin-top:14px">출석하고, 기록하고, 성장하세요. 모든 활동이 AK 포인트로 쌓입니다.</p>
     </div>
   </div>
 </header>
 
 <div class="sub-wrap">
   <aside class="side-tabs">
+    <button data-tab="checkin"><small>CHECK-IN</small>출석 체크</button>
+    <button data-tab="point"><small>AK POINT</small>AK 포인트</button>
+    <button data-tab="hall"><small>HALL OF FAME</small>명예의 전당</button>
     <button data-tab="log"><small>TRAINING LOG</small>훈련일지</button>
     <button data-tab="career"><small>CAREER</small>경력관리</button>
     <button data-tab="rules"><small>RULES</small>규칙</button>
   </aside>
   <main>
+    <section class="tab-panel" id="checkin">
+      <div class="panel-head"><h2><small>CHECK-IN</small>출석 체크</h2><p>출석 시 AK 포인트 +5 · 18시 이후 출석 −5</p></div>
+      <p class="demo-note"><b>시연 버전</b> — 실제 운영 시 수련생 아이디로 로그인하여 직접 출석합니다 (GPS 출석 검토 중). 지도자 확인 후 취소할 수 있습니다.</p>
+      <div class="form-card" id="self-checkin">
+        <header><h3>오늘의 출석</h3><span class="tag" id="today-label"></span></header>
+        <div class="form-body">
+          <div class="checkin-box">
+            <div class="field"><label>내 이름</label><select data-students></select></div>
+            <button class="btn primary checkin" disabled>출석 체크</button>
+          </div>
+          <div class="checkin-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="point">
+      <div class="panel-head"><h2><small>AK POINT</small>AK 포인트</h2><p>누적 등급제 · 순위 보상</p></div>
+      <div class="form-card"><header><h3>누적 등급제</h3><span class="tag">등급별 패치 · 띠 끈 제공</span></header>
+        <div class="form-body"><div class="tiers" data-tiers></div>
+          <p class="muted" style="font-size:12.5px;margin-top:10px">루키 (~99) · 브론즈 (~499) · 실버 (~1,000) · 골드 (~2,000) · 플래티넘 (~4,000) · 다이아몬드 (~7,000) · 레전드 (10,000)</p></div></div>
+      <div class="form-card"><header><h3>순위 보상</h3><span class="tag">월간 · 분기 · 학기 · 연간 · 상시</span></header>
+        <div class="form-body"><ul class="reward-list">
+          <li><b>월간 순위<small>청소 우선 선택권</small></b><p>각 청소 파트별 1명씩 선택 (2명씩 고르면 친한 친구끼리 모일 수 있어 1명씩). 그 외 인원은 지도진이 배정합니다.</p></li>
+          <li><b>분기 순위<small>명예의 전당</small></b><p>명예의 전당 등재 (월간 · 연간 활용 가능)</p></li>
+          <li><b>학기 순위<small>개인 레슨</small></b><p>희망 지도자의 개인 레슨 1시간</p></li>
+          <li><b>연간 순위<small>에어킥의 밤 시상</small></b><p>1~3위: 상장, 선물, 도복 패치, 프로필 사진 촬영, 트로피 또는 메달 · 1위는 음악 제작</p></li>
+          <li><b>연간 순위<small>해외 파견 기회</small></b><p>1위: 항공편 외 지원 (숙소·음식·보험·교통) · 2위: 항공편·숙소 외 지원 · 3위: 항공편·숙소·교통 외 지원 · 4~7위: 해외 파견 신청 가능 (본인 부담)</p></li>
+          <li><b>상시<small>달란트 상점</small></b><p>굿즈 · 간식을 AK 포인트로 구매 (가격은 높게!)</p></li>
+          <li><b>상시<small>후원 물품</small></b><p>스폰서 물품이 들어오면 개수에 맞게 순위대로 제공</p></li>
+        </ul></div></div>
+    </section>
+
+    <section class="tab-panel" id="hall">
+      <div class="panel-head"><h2><small>HALL OF FAME</small>명예의 전당</h2><p>AK 포인트 순위 (시연 데이터)</p></div>
+      <ol class="ranking" data-ranking="10"></ol>
+      <p class="muted" style="font-size:12.5px;margin-top:12px">연간 · 월간 선정, 국가대표 족자 제작, 단계별 포인트(재킷 촬영 · 포스터 · 프로필 영상 · 음악 제작 · 개인 홈페이지)는 명예의 전당 담당 파트에서 추가됩니다.</p>
+    </section>
+
     <section class="tab-panel" id="log">
       <div class="panel-head"><h2><small>TRAINING LOG</small>훈련일지</h2><p>매일의 수련을 기록하세요</p></div>
       <div class="form-card">
@@ -82,28 +124,32 @@
     </section>
 
     <section class="tab-panel" id="rules">
-      <div class="panel-head"><h2><small>RULES</small>규칙</h2><p>에어킥 수련생이 함께 지키는 약속</p></div>
-      <div class="form-card">
-        <header><h3>도장 규칙</h3><span class="tag">작성형식</span></header>
+      <div class="panel-head"><h2><small>RULES</small>에어킥 선수단 내부 규칙 및 서약서</h2>
+        <div class="seg" data-target="rule"><button class="active" data-val="pen">− 벌점 규칙</button><button data-val="mer">+ 상점 기준</button></div></div>
+      <div class="tbl-wrap" data-seg="rule" data-val="pen"><table class="rule-table" data-rule-table="penalties"></table></div>
+      <div class="tbl-wrap" data-seg="rule" data-val="mer" hidden><table class="rule-table" data-rule-table="merits"></table></div>
+      <div class="form-card" style="margin-top:18px">
+        <header><h3>서약</h3><span class="tag">작성형식</span></header>
         <div class="form-body">
-          <ol class="rule-list">
-            <li><input value="도장에 들어오고 나갈 때 국기와 관장님께 예를 갖춘다."></li>
-            <li><input value="수련 시간 10분 전에 도착해 도복을 갖춘다."></li>
-            <li><input value="사범님과 선·후배를 존중하고 바른 말을 사용한다."></li>
-            <li><input value="안전 수칙을 지키고 장비는 사용 후 제자리에 정리한다."></li>
-            <li><input value="시간을 지배하는 사람 — 약속한 시간을 지킨다. KICK THE TIME."></li>
-            <li><input placeholder="규칙을 추가하세요"></li>
-          </ol>
-          <div class="form-actions"><button class="btn primary" data-save>저장</button></div>
+          <p style="font-size:14px;margin-bottom:14px">본인은 에어킥 선수단의 일원으로서 위 규칙을 숙지하고 성실히 준수할 것을 서약합니다.</p>
+          <div class="fgrid c3">
+            <div class="field"><label>서약일</label><input type="date"></div>
+            <div class="field"><label>선수 (서명)</label><input></div>
+            <div class="field"><label>보호자 (서명)</label><input></div>
+          </div>
+          <div class="form-actions"><button class="btn primary" data-save>서약 제출</button></div>
         </div>
       </div>
     </section>
   </main>
 </div>
+<script>document.getElementById('today-label').textContent = new Date().toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short' });</script>
 <footer class="footer">
   <div><a href="index.html" class="brand"><img src="assets/img/logo-airkick.png" alt=""><span>AIR KICK</span></a></div>
   <div>에어킥 태권도장 · 충남 천안시 서북구 불당25로 226 골든스퀘어Ⅱ · TEL 041-566-6542<br>© AIR KICK Taekwondo. Kick the Time.</div>
 </footer>
+<script src="assets/js/ak-data.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/ak-app.js"></script>
 </body>
 </html>
