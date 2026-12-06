@@ -715,3 +715,6 @@ table.sheet.fee-tbl{min-width:0}
 .sns-links small{width:100%}
 
 .contact h2.h-kr,.info-list .v{word-break:keep-all}
+.sns-links a.yt:hover{border-color:#ff0033;background:rgba(255,0,51,.1)}
+.sns-links a.yt svg{color:#ff0033}
+.foot-sns svg{flex-shrink:0}
